@@ -1,0 +1,23 @@
+display_id,setting
+S1,Annual storage target; 0.90 in all years
+S2,Annual storage target; 1.05 in all years
+S3,Target timing; 1.15 -> 0.85; cumulative target fixed
+S4,Target timing; 0.85 -> 1.15; cumulative target fixed
+S5,Capture fixed / variable cost; Fixed 1/.90/.80/.70; variable 1/.93/.87/.80
+S6,Capture fixed / variable cost; Fixed 1/.75/.55/.40; variable 1/.82/.65/.55
+S7,Transport fixed / variable cost; Fixed 1/.95/.88/.80; variable 1/.97/.93/.90
+S8,Transport fixed / variable cost; Fixed 1/.80/.65/.50; variable 1/.90/.80/.70
+S9,Storage fixed / variable cost; Fixed 1/.94/.87/.80; variable 1/.97/.93/.90
+S10,Storage fixed / variable cost; Fixed 1/.80/.62/.50; variable 1/.90/.80/.70
+S11,Geological capacity; 0.75
+S12,Geological capacity; 1.25
+S13,Post-injection retention; 0.99 retained
+S14,Post-injection retention; 0.98 retained
+S15,Annual gross injection capacity; 0.75 at every sink; includes recycled CO2
+S16,Bohai Bay earliest availability; 2035 for all 248 candidate sinks
+S17,Oil price; 47.4 / 50.1 / 50.2 / 50.2 USD2023/bbl
+S18,EOR option; Disabled
+S19,"Target timing + capture learning; Front-loaded path + moderate capture-related learning (fixed 0.70, variable 0.80 at horizon end)"
+S20,Target + geological capacity; Annual target 1.05; cumulative capacity 0.75
+S21,Target + gross injection capacity; Annual target 1.05; gross injectivity 0.75
+S22,Target timing + Bohai availability; Front-loaded; all 248 Bohai Bay sinks available from 2035
